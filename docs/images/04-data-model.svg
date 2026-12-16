@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1180" width="1640" height="1180" role="img" aria-label="La'DUO data model"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7088"/></marker><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FE4D53"/><stop offset=".55" stop-color="#FF8750"/><stop offset="1" stop-color="#FBAF01"/></linearGradient></defs><rect width="1640" height="1180" fill="#f6f7fb"/><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><rect x="0" y="0" width="1640" height="8" fill="url(#brand)"/><text x="60" y="64" font-size="34" font-weight="800" fill="#0b0b10">La'DUO · data model</text><text x="60" y="94" font-size="17" fill="#5c5f73">Ten tables. All knowledge, learning and configuration live in the database, never in code</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><text x="1290" y="128" font-size="15" font-weight="800" fill="#7a7e94" letter-spacing="1.2">CONFIGURATION AND ACCESS</text><text x="60" y="128" font-size="15" font-weight="800" fill="#7a7e94" letter-spacing="1.2">CONVERSATION, KNOWLEDGE AND LEARNING</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="72" y="164" width="340" height="260" rx="18" fill="#4c399b"/>
+<rect x="68" y="160" width="340" height="260" rx="18" fill="#5f47c3"/>
+<rect x="60" y="150" width="340" height="260" rx="18" fill="#ffffff" stroke="#a28cfb" stroke-width="2"/>
+<path d="M60,168 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#7B5CFA"/>
+<text x="80" y="180" font-size="19" font-weight="800" fill="#fff">conversations</text>
+<text x="382" y="180" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">one per chat</text>
+<rect x="76" y="204" width="26" height="18" rx="5" fill="#F2A100"/><text x="89" y="217" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="112" y="218" font-size="14" font-weight="600" fill="#22232e">id</text><text x="382" y="218" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="112" y="243" font-size="14" font-weight="600" fill="#22232e">token</text><text x="382" y="243" text-anchor="end" font-size="12.5" fill="#8a8ea3">char(32)</text>
+<text x="112" y="268" font-size="14" font-weight="600" fill="#22232e">audience</text><text x="382" y="268" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="112" y="293" font-size="14" font-weight="600" fill="#22232e">user_name</text><text x="382" y="293" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="112" y="318" font-size="14" font-weight="600" fill="#22232e">user_email</text><text x="382" y="318" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="112" y="343" font-size="14" font-weight="600" fill="#22232e">voice</text><text x="382" y="343" text-anchor="end" font-size="12.5" fill="#8a8ea3">tinyint</text>
+<text x="112" y="368" font-size="14" font-weight="600" fill="#22232e">started_at</text><text x="382" y="368" text-anchor="end" font-size="12.5" fill="#8a8ea3">datetime</text>
+<text x="112" y="393" font-size="14" font-weight="600" fill="#22232e">last_activity</text><text x="382" y="393" text-anchor="end" font-size="12.5" fill="#8a8ea3">datetime</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="482" y="164" width="340" height="285" rx="18" fill="#9d2f33"/>
+<rect x="478" y="160" width="340" height="285" rx="18" fill="#c63c40"/>
+<rect x="470" y="150" width="340" height="285" rx="18" fill="#ffffff" stroke="#fe8286" stroke-width="2"/>
+<path d="M470,168 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#FE4D53"/>
+<text x="490" y="180" font-size="19" font-weight="800" fill="#fff">messages</text>
+<text x="792" y="180" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">every turn</text>
+<rect x="486" y="204" width="26" height="18" rx="5" fill="#F2A100"/><text x="499" y="217" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="522" y="218" font-size="14" font-weight="600" fill="#22232e">id</text><text x="792" y="218" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<rect x="486" y="229" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="499" y="242" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="522" y="243" font-size="14" font-weight="600" fill="#22232e">conversation_id</text><text x="792" y="243" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="522" y="268" font-size="14" font-weight="600" fill="#22232e">role</text><text x="792" y="268" text-anchor="end" font-size="12.5" fill="#8a8ea3">user | bot</text>
+<text x="522" y="293" font-size="14" font-weight="600" fill="#22232e">body</text><text x="792" y="293" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<rect x="486" y="304" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="499" y="317" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="522" y="318" font-size="14" font-weight="600" fill="#22232e">knowledge_id</text><text x="792" y="318" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="522" y="343" font-size="14" font-weight="600" fill="#22232e">confidence</text><text x="792" y="343" text-anchor="end" font-size="12.5" fill="#8a8ea3">decimal</text>
+<text x="522" y="368" font-size="14" font-weight="600" fill="#22232e">outcome</text><text x="792" y="368" text-anchor="end" font-size="12.5" fill="#8a8ea3">answered…</text>
+<text x="522" y="393" font-size="14" font-weight="600" fill="#22232e">feedback</text><text x="792" y="393" text-anchor="end" font-size="12.5" fill="#8a8ea3">+1 / −1</text>
+<text x="522" y="418" font-size="14" font-weight="600" fill="#22232e">created_at</text><text x="792" y="418" text-anchor="end" font-size="12.5" fill="#8a8ea3">datetime</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="892" y="164" width="340" height="335" rx="18" fill="#0b7066"/>
+<rect x="888" y="160" width="340" height="335" rx="18" fill="#0e8d81"/>
+<rect x="880" y="150" width="340" height="335" rx="18" fill="#ffffff" stroke="#59cbc0" stroke-width="2"/>
+<path d="M880,168 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#12B5A6"/>
+<text x="900" y="180" font-size="19" font-weight="800" fill="#fff">knowledge</text>
+<text x="1202" y="180" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">the brain</text>
+<rect x="896" y="204" width="26" height="18" rx="5" fill="#F2A100"/><text x="909" y="217" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="932" y="218" font-size="14" font-weight="600" fill="#22232e">id</text><text x="1202" y="218" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="932" y="243" font-size="14" font-weight="600" fill="#22232e">intent</text><text x="1202" y="243" text-anchor="end" font-size="12.5" fill="#8a8ea3">faq | smalltalk…</text>
+<text x="932" y="268" font-size="14" font-weight="600" fill="#22232e">question</text><text x="1202" y="268" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<text x="932" y="293" font-size="14" font-weight="600" fill="#22232e">keywords</text><text x="1202" y="293" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<text x="932" y="318" font-size="14" font-weight="600" fill="#22232e">answer</text><text x="1202" y="318" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<rect x="896" y="329" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="909" y="342" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="932" y="343" font-size="14" font-weight="600" fill="#22232e">category_id</text><text x="1202" y="343" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="932" y="368" font-size="14" font-weight="600" fill="#22232e">audience</text><text x="1202" y="368" text-anchor="end" font-size="12.5" fill="#8a8ea3">all | list</text>
+<text x="932" y="393" font-size="14" font-weight="600" fill="#22232e">escalate</text><text x="1202" y="393" text-anchor="end" font-size="12.5" fill="#8a8ea3">tinyint</text>
+<text x="932" y="418" font-size="14" font-weight="600" fill="#22232e">status</text><text x="1202" y="418" text-anchor="end" font-size="12.5" fill="#8a8ea3">active | draft</text>
+<text x="932" y="443" font-size="14" font-weight="600" fill="#22232e">source</text><text x="1202" y="443" text-anchor="end" font-size="12.5" fill="#8a8ea3">manual | import</text>
+<text x="932" y="468" font-size="14" font-weight="600" fill="#22232e">hits / helpful / unhelpful</text><text x="1202" y="468" text-anchor="end" font-size="12.5" fill="#8a8ea3">counters</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="72" y="654" width="340" height="310" rx="18" fill="#8d2125"/>
+<rect x="68" y="650" width="340" height="310" rx="18" fill="#b22a2f"/>
+<rect x="60" y="640" width="340" height="310" rx="18" fill="#ffffff" stroke="#ec7277" stroke-width="2"/>
+<path d="M60,658 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#E5363D"/>
+<text x="80" y="670" font-size="19" font-weight="800" fill="#fff">escalations</text>
+<text x="382" y="670" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">hand-offs</text>
+<rect x="76" y="694" width="26" height="18" rx="5" fill="#F2A100"/><text x="89" y="707" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="112" y="708" font-size="14" font-weight="600" fill="#22232e">id</text><text x="382" y="708" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="112" y="733" font-size="14" font-weight="600" fill="#22232e">ref</text><text x="382" y="733" text-anchor="end" font-size="12.5" fill="#8a8ea3">LD-XXXXXX</text>
+<rect x="76" y="744" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="89" y="757" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="112" y="758" font-size="14" font-weight="600" fill="#22232e">conversation_id</text><text x="382" y="758" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<rect x="76" y="769" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="89" y="782" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="112" y="783" font-size="14" font-weight="600" fill="#22232e">category_id</text><text x="382" y="783" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="112" y="808" font-size="14" font-weight="600" fill="#22232e">user_email</text><text x="382" y="808" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="112" y="833" font-size="14" font-weight="600" fill="#22232e">query</text><text x="382" y="833" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<text x="112" y="858" font-size="14" font-weight="600" fill="#22232e">details</text><text x="382" y="858" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<text x="112" y="883" font-size="14" font-weight="600" fill="#22232e">officer_email</text><text x="382" y="883" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="112" y="908" font-size="14" font-weight="600" fill="#22232e">status</text><text x="382" y="908" text-anchor="end" font-size="12.5" fill="#8a8ea3">open | in progress | resolved</text>
+<text x="112" y="933" font-size="14" font-weight="600" fill="#22232e">mail_sent</text><text x="382" y="933" text-anchor="end" font-size="12.5" fill="#8a8ea3">tinyint</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="482" y="654" width="340" height="210" rx="18" fill="#966300"/>
+<rect x="478" y="650" width="340" height="210" rx="18" fill="#bc7d00"/>
+<rect x="470" y="640" width="340" height="210" rx="18" fill="#ffffff" stroke="#f5bd4c" stroke-width="2"/>
+<path d="M470,658 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#F2A100"/>
+<text x="490" y="670" font-size="19" font-weight="800" fill="#fff">categories</text>
+<text x="792" y="670" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">topic + officer</text>
+<rect x="486" y="694" width="26" height="18" rx="5" fill="#F2A100"/><text x="499" y="707" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="522" y="708" font-size="14" font-weight="600" fill="#22232e">id</text><text x="792" y="708" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="522" y="733" font-size="14" font-weight="600" fill="#22232e">name</text><text x="792" y="733" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="522" y="758" font-size="14" font-weight="600" fill="#22232e">description</text><text x="792" y="758" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="522" y="783" font-size="14" font-weight="600" fill="#22232e">officer_name</text><text x="792" y="783" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="522" y="808" font-size="14" font-weight="600" fill="#22232e">officer_email</text><text x="792" y="808" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="522" y="833" font-size="14" font-weight="600" fill="#22232e">color / icon</text><text x="792" y="833" text-anchor="end" font-size="12.5" fill="#8a8ea3">style</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="892" y="654" width="340" height="235" rx="18" fill="#1c6138"/>
+<rect x="888" y="650" width="340" height="235" rx="18" fill="#237b46"/>
+<rect x="880" y="640" width="340" height="235" rx="18" fill="#ffffff" stroke="#6cbb8c" stroke-width="2"/>
+<path d="M880,658 a18,18 0 0 1 18,-18 h304 a18,18 0 0 1 18,18 v28 h-340 z" fill="#2E9E5B"/>
+<text x="900" y="670" font-size="19" font-weight="800" fill="#fff">learned_queries</text>
+<text x="1202" y="670" text-anchor="end" font-size="12.5" fill="#fff" opacity=".9">memory</text>
+<rect x="896" y="694" width="26" height="18" rx="5" fill="#F2A100"/><text x="909" y="707" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="932" y="708" font-size="14" font-weight="600" fill="#22232e">id</text><text x="1202" y="708" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<rect x="896" y="719" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="909" y="732" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text>
+<text x="932" y="733" font-size="14" font-weight="600" fill="#22232e">knowledge_id</text><text x="1202" y="733" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="932" y="758" font-size="14" font-weight="600" fill="#22232e">query_text</text><text x="1202" y="758" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="932" y="783" font-size="14" font-weight="600" fill="#22232e">signature</text><text x="1202" y="783" text-anchor="end" font-size="12.5" fill="#8a8ea3">sorted word stems</text>
+<text x="932" y="808" font-size="14" font-weight="600" fill="#22232e">polarity</text><text x="1202" y="808" text-anchor="end" font-size="12.5" fill="#8a8ea3">+1 learned / −1 rejected</text>
+<text x="932" y="833" font-size="14" font-weight="600" fill="#22232e">weight</text><text x="1202" y="833" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="932" y="858" font-size="14" font-weight="600" fill="#22232e">status</text><text x="1202" y="858" text-anchor="end" font-size="12.5" fill="#8a8ea3">approved | rejected</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="1302" y="164" width="290" height="185" rx="18" fill="#1a1a21"/>
+<rect x="1298" y="160" width="290" height="185" rx="18" fill="#20202a"/>
+<rect x="1290" y="150" width="290" height="185" rx="18" fill="#ffffff" stroke="#696972" stroke-width="2"/>
+<path d="M1290,168 a18,18 0 0 1 18,-18 h254 a18,18 0 0 1 18,18 v28 h-290 z" fill="#2a2a36"/>
+<text x="1310" y="180" font-size="19" font-weight="800" fill="#fff">admins</text>
+<rect x="1306" y="204" width="26" height="18" rx="5" fill="#F2A100"/><text x="1319" y="217" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="1342" y="218" font-size="14" font-weight="600" fill="#22232e">id</text><text x="1562" y="218" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="1342" y="243" font-size="14" font-weight="600" fill="#22232e">name / email</text><text x="1562" y="243" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="268" font-size="14" font-weight="600" fill="#22232e">password_hash</text><text x="1562" y="268" text-anchor="end" font-size="12.5" fill="#8a8ea3">bcrypt</text>
+<text x="1342" y="293" font-size="14" font-weight="600" fill="#22232e">role</text><text x="1562" y="293" text-anchor="end" font-size="12.5" fill="#8a8ea3">admin | editor</text>
+<text x="1342" y="318" font-size="14" font-weight="600" fill="#22232e">status / last_login</text><text x="1562" y="318" text-anchor="end" font-size="12.5" fill="#8a8ea3"></text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="1302" y="386" width="290" height="185" rx="18" fill="#1b569e"/>
+<rect x="1298" y="382" width="290" height="185" rx="18" fill="#236dc6"/>
+<rect x="1290" y="372" width="290" height="185" rx="18" fill="#ffffff" stroke="#6caeff" stroke-width="2"/>
+<path d="M1290,390 a18,18 0 0 1 18,-18 h254 a18,18 0 0 1 18,18 v28 h-290 z" fill="#2D8CFF"/>
+<text x="1310" y="402" font-size="19" font-weight="800" fill="#fff">links</text>
+<rect x="1306" y="426" width="26" height="18" rx="5" fill="#F2A100"/><text x="1319" y="439" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="1342" y="440" font-size="14" font-weight="600" fill="#22232e">id</text><text x="1562" y="440" text-anchor="end" font-size="12.5" fill="#8a8ea3">int</text>
+<text x="1342" y="465" font-size="14" font-weight="600" fill="#22232e">label / url</text><text x="1562" y="465" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="490" font-size="14" font-weight="600" fill="#22232e">description</text><text x="1562" y="490" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="515" font-size="14" font-weight="600" fill="#22232e">icon</text><text x="1562" y="515" text-anchor="end" font-size="12.5" fill="#8a8ea3">Remix icon</text>
+<text x="1342" y="540" font-size="14" font-weight="600" fill="#22232e">sort_order / active</text><text x="1562" y="540" text-anchor="end" font-size="12.5" fill="#8a8ea3"></text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="1302" y="608" width="290" height="135" rx="18" fill="#08625a"/>
+<rect x="1298" y="604" width="290" height="135" rx="18" fill="#0a7c71"/>
+<rect x="1290" y="594" width="290" height="135" rx="18" fill="#ffffff" stroke="#56bbb2" stroke-width="2"/>
+<path d="M1290,612 a18,18 0 0 1 18,-18 h254 a18,18 0 0 1 18,18 v28 h-290 z" fill="#0E9F92"/>
+<text x="1310" y="624" font-size="19" font-weight="800" fill="#fff">settings</text>
+<rect x="1306" y="648" width="26" height="18" rx="5" fill="#F2A100"/><text x="1319" y="661" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text>
+<text x="1342" y="662" font-size="14" font-weight="600" fill="#22232e">skey</text><text x="1562" y="662" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="687" font-size="14" font-weight="600" fill="#22232e">svalue</text><text x="1562" y="687" text-anchor="end" font-size="12.5" fill="#8a8ea3">text</text>
+<text x="1342" y="712" font-size="14" font-weight="600" fill="#22232e">30+ keys</text><text x="1562" y="712" text-anchor="end" font-size="12.5" fill="#8a8ea3">config</text>
+</g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="1302" y="790" width="290" height="135" rx="18" fill="#424554"/>
+<rect x="1298" y="786" width="290" height="135" rx="18" fill="#53576a"/>
+<rect x="1290" y="776" width="290" height="135" rx="18" fill="#ffffff" stroke="#979aab" stroke-width="2"/>
+<path d="M1290,794 a18,18 0 0 1 18,-18 h254 a18,18 0 0 1 18,18 v28 h-290 z" fill="#6b7088"/>
+<text x="1310" y="806" font-size="19" font-weight="800" fill="#fff">login_attempts</text>
+<text x="1342" y="844" font-size="14" font-weight="600" fill="#22232e">ip</text><text x="1562" y="844" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="869" font-size="14" font-weight="600" fill="#22232e">email</text><text x="1562" y="869" text-anchor="end" font-size="12.5" fill="#8a8ea3">varchar</text>
+<text x="1342" y="894" font-size="14" font-weight="600" fill="#22232e">created_at</text><text x="1562" y="894" text-anchor="end" font-size="12.5" fill="#8a8ea3">datetime</text>
+</g><line x1="470" y1="292" x2="400" y2="280" stroke="#6b7088" stroke-width="3" stroke-linecap="round" /><line x1="810" y1="292" x2="880" y2="318" stroke="#6b7088" stroke-width="3" stroke-linecap="round" /><line x1="230" y1="640" x2="230" y2="410" stroke="#6b7088" stroke-width="3" stroke-linecap="round" /><line x1="1050" y1="640" x2="1050" y2="485" stroke="#6b7088" stroke-width="3" stroke-linecap="round" /><line x1="400" y1="795" x2="470" y2="745" stroke="#6b7088" stroke-width="3" stroke-linecap="round" /><path d="M940,485 V580 Q940,610 910,610 H840 Q800,610 750,640 " fill="none" stroke="#6b7088" stroke-width="3" stroke-linecap="round" marker-end="url(#arr)"/><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="450" cy="289" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="450" y="293" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="420" cy="284" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="420" y="288" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="829" cy="299" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="829" y="304" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="861" cy="311" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="861" y="315" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="230" cy="620" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="230" y="624" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="230" cy="430" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="230" y="434" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="1050" cy="620" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="1050" y="624" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="1050" cy="505" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="1050" y="510" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="416" cy="783" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="416" y="788" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="454" cy="757" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="454" y="761" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="940" cy="507" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="940" y="512" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">N</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><circle cx="750" cy="618" r="12" fill="#fff" stroke="#6b7088" stroke-width="2.2"/><text x="750" y="622" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3a3d52">1</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#5c5f73"><rect x="60" y="1096" width="26" height="18" rx="5" fill="#F2A100"/><text x="73" y="1109" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">PK</text><text x="96" y="1110">primary key</text><rect x="210" y="1096" width="26" height="18" rx="5" fill="#2D8CFF"/><text x="223" y="1109" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">FK</text><text x="246" y="1110">foreign key</text><text x="380" y="1110">N → 1 : many rows point to one parent</text></g><g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"><text x="60" y="1154" font-size="13" fill="#8a8ea3">La'DUO  ·  Automated support chatbot  ·  Architecture series</text><text x="1580" y="1154" font-size="13" fill="#8a8ea3" text-anchor="end">Dosumu Ololade (DUO)</text></g></svg>
